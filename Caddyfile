@@ -1,0 +1,8 @@
+{$DOMAIN} {
+	handle /api/* {
+		reverse_proxy worker:4000
+	}
+	handle {
+		reverse_proxy web:3000
+	}
+}

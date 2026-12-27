@@ -1,0 +1,25 @@
+{
+  "name": "downloader",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "web": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "worker": "node worker/server.ts",
+    "test": "node --test \"test/*.test.ts\"",
+    "typecheck": "tsc --noEmit",
+    "smoke": "node scripts/smoke.ts"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2"
+  }
+}
